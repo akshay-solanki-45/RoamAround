@@ -13,7 +13,7 @@ RoamAround is a full-stack BnB (Bed & Breakfast) style booking platform where us
 ## 🛠️ Tech Stack
 
 - **Frontend:** HTML, CSS
-- **Backend:** Node.js, Express.js, EJS mate
+- **Backend:** Node.js, Express.js, Mongoose, EJS, schema design
 - **Database:** MongoDB
 
 ## 📚 What I Learned
