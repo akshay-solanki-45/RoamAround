@@ -2,7 +2,7 @@ const sampleListings = [
   {
     "title": "Cozy Studio near Eiffel Tower",
     "description": "A charming studio apartment with a balcony view of the Eiffel Tower, perfect for couples.",
-    "image": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1200&q=80" },
     "price": 120,
     "location": "Paris",
     "country": "France"
@@ -10,7 +10,7 @@ const sampleListings = [
   {
     "title": "Beachfront Villa with Pool",
     "description": "Luxury villa right on the beach with private pool and modern interiors.",
-    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" },
     "price": 350,
     "location": "Malibu",
     "country": "USA"
@@ -18,7 +18,7 @@ const sampleListings = [
   {
     "title": "Traditional Ryokan Experience",
     "description": "Stay in a Japanese-style inn with tatami mats, futons, and hot spring baths.",
-    "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80" },
     "price": 95,
     "location": "Kyoto",
     "country": "Japan"
@@ -26,7 +26,7 @@ const sampleListings = [
   {
     "title": "Rustic Cabin in the Woods",
     "description": "A peaceful log cabin surrounded by pine forests, ideal for nature lovers.",
-    "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80" },
     "price": 80,
     "location": "Colorado",
     "country": "USA"
@@ -34,7 +34,7 @@ const sampleListings = [
   {
     "title": "Modern Apartment Downtown",
     "description": "Stylish apartment in the heart of the city with skyline views.",
-    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80" },
     "price": 150,
     "location": "Toronto",
     "country": "Canada"
@@ -42,7 +42,7 @@ const sampleListings = [
   {
     "title": "Santorini Cliffside Suite",
     "description": "Romantic suite with panoramic views of the caldera and sunset.",
-    "image": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1200&q=80" },
     "price": 220,
     "location": "Santorini",
     "country": "Greece"
@@ -50,7 +50,7 @@ const sampleListings = [
   {
     "title": "Safari Lodge Adventure",
     "description": "Stay close to wildlife in a luxury safari lodge with guided tours.",
-    "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=80" },
     "price": 300,
     "location": "Maasai Mara",
     "country": "Kenya"
@@ -58,7 +58,7 @@ const sampleListings = [
   {
     "title": "Historic Stone Cottage",
     "description": "Quaint stone cottage with fireplace and garden in the countryside.",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" },
     "price": 70,
     "location": "Cotswolds",
     "country": "UK"
@@ -66,7 +66,7 @@ const sampleListings = [
   {
     "title": "Skyline Penthouse",
     "description": "Luxury penthouse with rooftop terrace and panoramic city views.",
-    "image": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=1200&q=80" },
     "price": 500,
     "location": "New York",
     "country": "USA"
@@ -74,7 +74,7 @@ const sampleListings = [
   {
     "title": "Desert Dome Stay",
     "description": "Unique dome house in the desert with stargazing opportunities.",
-    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80" },
     "price": 110,
     "location": "Joshua Tree",
     "country": "USA"
@@ -82,7 +82,7 @@ const sampleListings = [
   {
     "title": "Lakeview Treehouse Retreat",
     "description": "A cozy treehouse overlooking a serene lake, perfect for a romantic getaway.",
-    "image": "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?auto=format&fit=crop&w=1200&q=80" },
     "price": 130,
     "location": "Lake Tahoe",
     "country": "USA"
@@ -90,7 +90,7 @@ const sampleListings = [
   {
     "title": "Charming Canal Apartment",
     "description": "Bright apartment with large windows and views of Amsterdam’s iconic canals.",
-    "image": "https://images.unsplash.com/photo-1517736996303-4eec4a66bb17?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1517736996303-4eec4a66bb17?auto=format&fit=crop&w=1200&q=80" },
     "price": 160,
     "location": "Amsterdam",
     "country": "Netherlands"
@@ -98,7 +98,7 @@ const sampleListings = [
   {
     "title": "Mountain Chalet Escape",
     "description": "Rustic chalet with fireplace and balcony views of the Swiss Alps.",
-    "image": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80" },
     "price": 250,
     "location": "Zermatt",
     "country": "Switzerland"
@@ -106,7 +106,7 @@ const sampleListings = [
   {
     "title": "Luxury Desert Camp",
     "description": "Stay in a glamorous desert tent with private dining and camel rides.",
-    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" },
     "price": 180,
     "location": "Merzouga",
     "country": "Morocco"
@@ -114,7 +114,7 @@ const sampleListings = [
   {
     "title": "Tropical Bungalow Hideaway",
     "description": "Beachside bungalow surrounded by palm trees, steps away from turquoise waters.",
-    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" },
     "price": 140,
     "location": "Phuket",
     "country": "Thailand"
@@ -122,7 +122,7 @@ const sampleListings = [
   {
     "title": "Historic Loft Apartment",
     "description": "Stylish loft in a converted warehouse with exposed brick and modern amenities.",
-    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80" },
     "price": 175,
     "location": "Berlin",
     "country": "Germany"
@@ -130,7 +130,7 @@ const sampleListings = [
   {
     "title": "Countryside Farm Stay",
     "description": "Experience rural life in a farmhouse with fresh produce and open fields.",
-    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80" },
     "price": 90,
     "location": "Punjab",
     "country": "India"
@@ -138,7 +138,7 @@ const sampleListings = [
   {
     "title": "Oceanfront Condo",
     "description": "Modern condo with balcony views of the Pacific Ocean and direct beach access.",
-    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80" },
     "price": 200,
     "location": "Honolulu",
     "country": "USA"
@@ -146,7 +146,7 @@ const sampleListings = [
   {
     "title": "Rainforest Eco Lodge",
     "description": "Sustainable lodge deep in the rainforest with guided nature walks.",
-    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80" },
     "price": 120,
     "location": "Costa Rica",
     "country": "Costa Rica"
@@ -154,7 +154,7 @@ const sampleListings = [
   {
     "title": "City Center Studio",
     "description": "Compact studio in the heart of the city, walking distance to major attractions.",
-    "image": "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80" },
     "price": 100,
     "location": "Barcelona",
     "country": "Spain"
@@ -162,7 +162,7 @@ const sampleListings = [
   {
     "title": "Clifftop Ocean Villa",
     "description": "A luxurious villa perched on a cliff with sweeping ocean views.",
-    "image": "https://picsum.photos/seed/clifftopvilla/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/clifftopvilla/400/300" },
     "price": 400,
     "location": "Bali",
     "country": "Indonesia"
@@ -170,7 +170,7 @@ const sampleListings = [
   {
     "title": "Countryside Vineyard Stay",
     "description": "Stay among rolling vineyards with wine tasting tours included.",
-    "image": "https://picsum.photos/seed/vineyardstay/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/vineyardstay/400/300" },
     "price": 180,
     "location": "Tuscany",
     "country": "Italy"
@@ -178,7 +178,7 @@ const sampleListings = [
   {
     "title": "Urban Loft with Skyline View",
     "description": "Modern loft apartment with floor-to-ceiling windows overlooking the city.",
-    "image": "https://picsum.photos/seed/urbanloft/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/urbanloft/400/300" },
     "price": 220,
     "location": "Chicago",
     "country": "USA"
@@ -186,7 +186,7 @@ const sampleListings = [
   {
     "title": "Island Overwater Bungalow",
     "description": "Private bungalow built over turquoise waters with glass floor panels.",
-    "image": "https://picsum.photos/seed/overwaterbungalow/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/overwaterbungalow/400/300" },
     "price": 500,
     "location": "Maldives",
     "country": "Maldives"
@@ -194,7 +194,7 @@ const sampleListings = [
   {
     "title": "Historic Colonial House",
     "description": "Elegant colonial-style home with antique furnishings and a lush garden.",
-    "image": "https://picsum.photos/seed/colonialhouse/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/colonialhouse/400/300" },
     "price": 150,
     "location": "Cartagena",
     "country": "Colombia"
@@ -202,7 +202,7 @@ const sampleListings = [
   {
     "title": "Snowy Mountain Cabin",
     "description": "Cozy cabin with fireplace and ski-in/ski-out access.",
-    "image": "https://picsum.photos/seed/snowcabin/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/snowcabin/400/300" },
     "price": 200,
     "location": "Aspen",
     "country": "USA"
@@ -210,7 +210,7 @@ const sampleListings = [
   {
     "title": "Jungle Treehouse Escape",
     "description": "Elevated treehouse surrounded by lush jungle and wildlife sounds.",
-    "image": "https://picsum.photos/seed/jungletreehouse/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/jungletreehouse/400/300" },
     "price": 120,
     "location": "Ubud",
     "country": "Indonesia"
@@ -218,7 +218,7 @@ const sampleListings = [
   {
     "title": "Luxury Marina Apartment",
     "description": "Apartment with balcony overlooking yachts and the marina skyline.",
-    "image": "https://picsum.photos/seed/marinaapt/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/marinaapt/400/300" },
     "price": 260,
     "location": "Dubai",
     "country": "UAE"
@@ -226,7 +226,7 @@ const sampleListings = [
   {
     "title": "Rustic Desert Adobe",
     "description": "Traditional adobe house with rustic charm and desert views.",
-    "image": "https://picsum.photos/seed/adobehouse/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/adobehouse/400/300" },
     "price": 90,
     "location": "Santa Fe",
     "country": "USA"
@@ -234,7 +234,7 @@ const sampleListings = [
   {
     "title": "Secluded Forest Cottage",
     "description": "Hidden cottage surrounded by tall pines, perfect for solitude.",
-    "image": "https://picsum.photos/seed/forestcottage/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/forestcottage/400/300" },
     "price": 100,
     "location": "Oregon",
     "country": "USA"
@@ -242,7 +242,7 @@ const sampleListings = [
   {
     "title": "Modern Beach Condo",
     "description": "Stylish condo with direct beach access and oceanfront balcony.",
-    "image": "https://picsum.photos/seed/beachcondo/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/beachcondo/400/300" },
     "price": 210,
     "location": "Miami",
     "country": "USA"
@@ -250,7 +250,7 @@ const sampleListings = [
   {
     "title": "Traditional Stone House",
     "description": "Charming stone house with rustic interiors and mountain views.",
-    "image": "https://picsum.photos/seed/stonehouse/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/stonehouse/400/300" },
     "price": 130,
     "location": "Crete",
     "country": "Greece"
@@ -258,7 +258,7 @@ const sampleListings = [
   {
     "title": "City Penthouse with Rooftop Pool",
     "description": "Penthouse apartment featuring a private rooftop pool and lounge.",
-    "image": "https://picsum.photos/seed/rooftoppool/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/rooftoppool/400/300" },
     "price": 600,
     "location": "Bangkok",
     "country": "Thailand"
@@ -266,7 +266,7 @@ const sampleListings = [
   {
     "title": "Eco-Friendly Bamboo Hut",
     "description": "Sustainable bamboo hut with open-air design and natural cooling.",
-    "image": "https://picsum.photos/seed/bamboohut/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/bamboohut/400/300" },
     "price": 80,
     "location": "Chiang Mai",
     "country": "Thailand"
@@ -274,7 +274,7 @@ const sampleListings = [
   {
     "title": "Luxury Ski Chalet",
     "description": "Spacious chalet with hot tub, fireplace, and mountain views.",
-    "image": "https://picsum.photos/seed/skichalet/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/skichalet/400/300" },
     "price": 350,
     "location": "Chamonix",
     "country": "France"
@@ -282,7 +282,7 @@ const sampleListings = [
   {
     "title": "Historic Castle Stay",
     "description": "Live like royalty in a medieval castle with grand halls.",
-    "image": "https://picsum.photos/seed/castlestay/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/castlestay/400/300" },
     "price": 700,
     "location": "Edinburgh",
     "country": "UK"
@@ -290,7 +290,7 @@ const sampleListings = [
   {
     "title": "Tropical Jungle Villa",
     "description": "Private villa surrounded by tropical gardens and infinity pool.",
-    "image": "https://picsum.photos/seed/junglevilla/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/junglevilla/400/300" },
     "price": 280,
     "location": "Bali",
     "country": "Indonesia"
@@ -298,7 +298,7 @@ const sampleListings = [
   {
     "title": "City Studio Apartment",
     "description": "Compact studio with modern amenities in the city center.",
-    "image": "https://picsum.photos/seed/citystudio2/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/citystudio2/400/300" },
     "price": 95,
     "location": "Madrid",
     "country": "Spain"
@@ -306,7 +306,7 @@ const sampleListings = [
   {
     "title": "Countryside Barn Conversion",
     "description": "Renovated barn with rustic charm and modern comforts.",
-    "image": "https://picsum.photos/seed/barnconversion/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/barnconversion/400/300" },
     "price": 160,
     "location": "Devon",
     "country": "UK"
@@ -314,7 +314,7 @@ const sampleListings = [
   {
     "title": "Island Cliffside Retreat",
     "description": "Secluded retreat with panoramic sea views and private terrace.",
-    "image": "https://picsum.photos/seed/cliffretreat/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/cliffretreat/400/300" },
     "price": 300,
     "location": "Madeira",
     "country": "Portugal"
@@ -322,7 +322,7 @@ const sampleListings = [
   {
     "title": "Clifftop Ocean Villa",
     "description": "A luxurious villa perched on a cliff with sweeping ocean views.",
-    "image": "https://picsum.photos/seed/clifftopvilla/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/clifftopvilla/400/300" },
     "price": 400,
     "location": "Bali",
     "country": "Indonesia"
@@ -330,7 +330,7 @@ const sampleListings = [
   {
     "title": "Countryside Vineyard Stay",
     "description": "Stay among rolling vineyards with wine tasting tours included.",
-    "image": "https://picsum.photos/seed/vineyardstay/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/vineyardstay/400/300" },
     "price": 180,
     "location": "Tuscany",
     "country": "Italy"
@@ -338,7 +338,7 @@ const sampleListings = [
   {
     "title": "Urban Loft with Skyline View",
     "description": "Modern loft apartment with floor-to-ceiling windows overlooking the city.",
-    "image": "https://picsum.photos/seed/urbanloft/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/urbanloft/400/300" },
     "price": 220,
     "location": "Chicago",
     "country": "USA"
@@ -346,7 +346,7 @@ const sampleListings = [
   {
     "title": "Island Overwater Bungalow",
     "description": "Private bungalow built over turquoise waters with glass floor panels.",
-    "image": "https://picsum.photos/seed/overwaterbungalow/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/overwaterbungalow/400/300" },
     "price": 500,
     "location": "Maldives",
     "country": "Maldives"
@@ -354,7 +354,7 @@ const sampleListings = [
   {
     "title": "Historic Colonial House",
     "description": "Elegant colonial-style home with antique furnishings and a lush garden.",
-    "image": "https://picsum.photos/seed/colonialhouse/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/colonialhouse/400/300" },
     "price": 150,
     "location": "Cartagena",
     "country": "Colombia"
@@ -362,7 +362,7 @@ const sampleListings = [
   {
     "title": "Snowy Mountain Cabin",
     "description": "Cozy cabin with fireplace and ski-in/ski-out access.",
-    "image": "https://picsum.photos/seed/snowcabin/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/snowcabin/400/300" },
     "price": 200,
     "location": "Aspen",
     "country": "USA"
@@ -370,7 +370,7 @@ const sampleListings = [
   {
     "title": "Jungle Treehouse Escape",
     "description": "Elevated treehouse surrounded by lush jungle and wildlife sounds.",
-    "image": "https://picsum.photos/seed/jungletreehouse/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/jungletreehouse/400/300" },
     "price": 120,
     "location": "Ubud",
     "country": "Indonesia"
@@ -378,7 +378,7 @@ const sampleListings = [
   {
     "title": "Luxury Marina Apartment",
     "description": "Apartment with balcony overlooking yachts and the marina skyline.",
-    "image": "https://picsum.photos/seed/marinaapt/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/marinaapt/400/300" },
     "price": 260,
     "location": "Dubai",
     "country": "UAE"
@@ -386,7 +386,7 @@ const sampleListings = [
   {
     "title": "Rustic Desert Adobe",
     "description": "Traditional adobe house with rustic charm and desert views.",
-    "image": "https://picsum.photos/seed/adobehouse/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/adobehouse/400/300" },
     "price": 90,
     "location": "Santa Fe",
     "country": "USA"
@@ -394,7 +394,7 @@ const sampleListings = [
   {
     "title": "Secluded Forest Cottage",
     "description": "Hidden cottage surrounded by tall pines, perfect for solitude.",
-    "image": "https://picsum.photos/seed/forestcottage/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/forestcottage/400/300" },
     "price": 100,
     "location": "Oregon",
     "country": "USA"
@@ -402,7 +402,7 @@ const sampleListings = [
   {
     "title": "Modern Beach Condo",
     "description": "Stylish condo with direct beach access and oceanfront balcony.",
-    "image": "https://picsum.photos/seed/beachcondo/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/beachcondo/400/300" },
     "price": 210,
     "location": "Miami",
     "country": "USA"
@@ -410,7 +410,7 @@ const sampleListings = [
   {
     "title": "Traditional Stone House",
     "description": "Charming stone house with rustic interiors and mountain views.",
-    "image": "https://picsum.photos/seed/stonehouse/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/stonehouse/400/300" },
     "price": 130,
     "location": "Crete",
     "country": "Greece"
@@ -418,7 +418,7 @@ const sampleListings = [
   {
     "title": "City Penthouse with Rooftop Pool",
     "description": "Penthouse apartment featuring a private rooftop pool and lounge.",
-    "image": "https://picsum.photos/seed/rooftoppool/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/rooftoppool/400/300" },
     "price": 600,
     "location": "Bangkok",
     "country": "Thailand"
@@ -426,7 +426,7 @@ const sampleListings = [
   {
     "title": "Eco-Friendly Bamboo Hut",
     "description": "Sustainable bamboo hut with open-air design and natural cooling.",
-    "image": "https://picsum.photos/seed/bamboohut/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/bamboohut/400/300" },
     "price": 80,
     "location": "Chiang Mai",
     "country": "Thailand"
@@ -434,7 +434,7 @@ const sampleListings = [
   {
     "title": "Luxury Ski Chalet",
     "description": "Spacious chalet with hot tub, fireplace, and mountain views.",
-    "image": "https://picsum.photos/seed/skichalet/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/skichalet/400/300" },
     "price": 350,
     "location": "Chamonix",
     "country": "France"
@@ -442,7 +442,7 @@ const sampleListings = [
   {
     "title": "Historic Castle Stay",
     "description": "Live like royalty in a medieval castle with grand halls.",
-    "image": "https://picsum.photos/seed/castlestay/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/castlestay/400/300" },
     "price": 700,
     "location": "Edinburgh",
     "country": "UK"
@@ -450,7 +450,7 @@ const sampleListings = [
   {
     "title": "Tropical Jungle Villa",
     "description": "Private villa surrounded by tropical gardens and infinity pool.",
-    "image": "https://picsum.photos/seed/junglevilla/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/junglevilla/400/300" },
     "price": 280,
     "location": "Bali",
     "country": "Indonesia"
@@ -458,7 +458,7 @@ const sampleListings = [
   {
     "title": "City Studio Apartment",
     "description": "Compact studio with modern amenities in the city center.",
-    "image": "https://picsum.photos/seed/citystudio2/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/citystudio2/400/300" },
     "price": 95,
     "location": "Madrid",
     "country": "Spain"
@@ -466,7 +466,7 @@ const sampleListings = [
   {
     "title": "Countryside Barn Conversion",
     "description": "Renovated barn with rustic charm and modern comforts.",
-    "image": "https://picsum.photos/seed/barnconversion/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/barnconversion/400/300" },
     "price": 160,
     "location": "Devon",
     "country": "UK"
@@ -474,7 +474,7 @@ const sampleListings = [
   {
     "title": "Island Cliffside Retreat",
     "description": "Secluded retreat with panoramic sea views and private terrace.",
-    "image": "https://picsum.photos/seed/cliffretreat/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/cliffretreat/400/300" },
     "price": 300,
     "location": "Madeira",
     "country": "Portugal"
@@ -482,7 +482,7 @@ const sampleListings = [
   {
     "title": "Velvet Garden House",
     "description": "Bright home with lush garden paths and a cozy reading nook.",
-    "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80" },
     "price": 135,
     "location": "Marrakech",
     "country": "Morocco"
@@ -490,7 +490,7 @@ const sampleListings = [
   {
     "title": "Aurora Cabin Retreat",
     "description": "Warm cabin with northern lights views and private fire pit.",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" },
     "price": 170,
     "location": "Reykjavik",
     "country": "Iceland"
@@ -498,7 +498,7 @@ const sampleListings = [
   {
     "title": "Harbor View Loft",
     "description": "Modern loft overlooking the harbor with exposed beams and natural light.",
-    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80" },
     "price": 190,
     "location": "Sydney",
     "country": "Australia"
@@ -506,7 +506,7 @@ const sampleListings = [
   {
     "title": "Misty Highlands Cottage",
     "description": "Quaint cottage surrounded by green hills and quiet walking trails.",
-    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80" },
     "price": 115,
     "location": "Scottish Highlands",
     "country": "UK"
@@ -514,7 +514,7 @@ const sampleListings = [
   {
     "title": "Sunset Riverside Villa",
     "description": "Elegant villa with a riverside deck and outdoor dining area.",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" },
     "price": 320,
     "location": "Napa Valley",
     "country": "USA"
@@ -522,7 +522,7 @@ const sampleListings = [
   {
     "title": "Lakeside Glass House",
     "description": "Contemporary stay with dramatic lake views and floor-to-ceiling windows.",
-    "image": "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80" },
     "price": 240,
     "location": "Queenstown",
     "country": "New Zealand"
@@ -530,7 +530,7 @@ const sampleListings = [
   {
     "title": "Golden Hour Apartment",
     "description": "Stylish city apartment with sunset balconies and boutique interiors.",
-    "image": "https://picsum.photos/seed/goldenhour/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/goldenhour/400/300" },
     "price": 145,
     "location": "Lisbon",
     "country": "Portugal"
@@ -538,7 +538,7 @@ const sampleListings = [
   {
     "title": "Cedar Forest Hideout",
     "description": "Peaceful hideout tucked within cedar trees and mountain air.",
-    "image": "https://picsum.photos/seed/cedarhideout/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/cedarhideout/400/300" },
     "price": 125,
     "location": "Vancouver Island",
     "country": "Canada"
@@ -546,7 +546,7 @@ const sampleListings = [
   {
     "title": "Marina Breeze Suite",
     "description": "Sleek suite with marina views and a private lounge terrace.",
-    "image": "https://picsum.photos/seed/marinabreeze/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/marinabreeze/400/300" },
     "price": 230,
     "location": "Antalya",
     "country": "Turkey"
@@ -554,7 +554,7 @@ const sampleListings = [
   {
     "title": "Butterfly Garden Cottage",
     "description": "Charming cottage surrounded by flowers, herbs, and quiet gardens.",
-    "image": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=1200&q=80" },
     "price": 110,
     "location": "Provence",
     "country": "France"
@@ -562,7 +562,7 @@ const sampleListings = [
   {
     "title": "Oceanview Casita",
     "description": "Cozy casita with open terraces and beautiful sea breeze all day.",
-    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80" },
     "price": 155,
     "location": "Tenerife",
     "country": "Spain"
@@ -570,7 +570,7 @@ const sampleListings = [
   {
     "title": "Alpine Panorama House",
     "description": "Spacious alpine home with ski access and dramatic mountain views.",
-    "image": "https://picsum.photos/seed/alpinepanorama/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/alpinepanorama/400/300" },
     "price": 360,
     "location": "St. Anton",
     "country": "Austria"
@@ -578,7 +578,7 @@ const sampleListings = [
   {
     "title": "Garden Courtyard Stay",
     "description": "Private courtyard retreat with vines, lanterns, and handmade decor.",
-    "image": "https://picsum.photos/seed/gardencourtyard/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/gardencourtyard/400/300" },
     "price": 140,
     "location": "Kyoto",
     "country": "Japan"
@@ -586,7 +586,7 @@ const sampleListings = [
   {
     "title": "Mesa Sunset Retreat",
     "description": "Minimalist desert retreat with sunset views and modern furnishings.",
-    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80" },
     "price": 165,
     "location": "Sedona",
     "country": "USA"
@@ -594,7 +594,7 @@ const sampleListings = [
   {
     "title": "Rooftop Garden Flat",
     "description": "City flat with a rooftop garden, lounge seating, and skyline views.",
-    "image": "https://picsum.photos/seed/rooftopgarden/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/rooftopgarden/400/300" },
     "price": 175,
     "location": "Seoul",
     "country": "South Korea"
@@ -602,7 +602,7 @@ const sampleListings = [
   {
     "title": "Pine Valley Cabin",
     "description": "Rustic cabin near trails, streams, and quiet mountain mornings.",
-    "image": "https://picsum.photos/seed/pinevalley/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/pinevalley/400/300" },
     "price": 130,
     "location": "Bozeman",
     "country": "USA"
@@ -610,7 +610,7 @@ const sampleListings = [
   {
     "title": "Lagoon Side Bungalow",
     "description": "Relaxing bungalow with direct lagoon access and open-air showers.",
-    "image": "https://picsum.photos/seed/lagoonbungalow/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/lagoonbungalow/400/300" },
     "price": 210,
     "location": "Bora Bora",
     "country": "French Polynesia"
@@ -618,7 +618,7 @@ const sampleListings = [
   {
     "title": "Old Town Loft",
     "description": "Historic loft in a cobblestone district with warm wooden interiors.",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" },
     "price": 160,
     "location": "Prague",
     "country": "Czech Republic"
@@ -626,7 +626,7 @@ const sampleListings = [
   {
     "title": "Palm Grove Villa",
     "description": "Private villa surrounded by palms, hammocks, and tropical gardens.",
-    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" },
     "price": 290,
     "location": "Aruba",
     "country": "Netherlands"
@@ -634,7 +634,7 @@ const sampleListings = [
   {
     "title": "Saffron House",
     "description": "Colorful home with handcrafted details and soft courtyard lighting.",
-    "image": "https://picsum.photos/seed/saffronhouse/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/saffronhouse/400/300" },
     "price": 150,
     "location": "Fes",
     "country": "Morocco"
@@ -642,7 +642,7 @@ const sampleListings = [
   {
     "title": "Moonlight Bay House",
     "description": "Relaxing seaside house with lanterns, decks, and evening breezes.",
-    "image": "https://picsum.photos/seed/moonlightbay/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/moonlightbay/400/300" },
     "price": 220,
     "location": "Halong Bay",
     "country": "Vietnam"
@@ -650,7 +650,7 @@ const sampleListings = [
   {
     "title": "Waveside Studio",
     "description": "Compact studio with ocean sounds, natural textures, and warm lighting.",
-    "image": "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80" },
     "price": 120,
     "location": "Porthleven",
     "country": "UK"
@@ -658,7 +658,7 @@ const sampleListings = [
   {
     "title": "Highland Meadow Lodge",
     "description": "Lodge with wide meadows, mountain views, and easy hiking access.",
-    "image": "https://picsum.photos/seed/highlandmeadow/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/highlandmeadow/400/300" },
     "price": 270,
     "location": "Banff",
     "country": "Canada"
@@ -666,7 +666,7 @@ const sampleListings = [
   {
     "title": "Canal Side Maison",
     "description": "Elegant home overlooking peaceful canals with cozy terrace seating.",
-    "image": "https://images.unsplash.com/photo-1517736996303-4eec4a66bb17?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1517736996303-4eec4a66bb17?auto=format&fit=crop&w=1200&q=80" },
     "price": 205,
     "location": "Bruges",
     "country": "Belgium"
@@ -674,7 +674,7 @@ const sampleListings = [
   {
     "title": "Cove View Residence",
     "description": "Bright residence nestled near a quiet cove and scenic shoreline.",
-    "image": "https://picsum.photos/seed/coveview/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/coveview/400/300" },
     "price": 250,
     "location": "Amalfi",
     "country": "Italy"
@@ -682,7 +682,7 @@ const sampleListings = [
   {
     "title": "Desert Bloom House",
     "description": "Warm desert home with courtyards, arches, and star-filled nights.",
-    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80" },
     "price": 180,
     "location": "Wadi Rum",
     "country": "Jordan"
@@ -690,7 +690,7 @@ const sampleListings = [
   {
     "title": "Forest Lantern Cabin",
     "description": "Woodsy cabin complete with lantern lighting and a private sauna.",
-    "image": "https://picsum.photos/seed/forestlantern/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/forestlantern/400/300" },
     "price": 195,
     "location": "Asheville",
     "country": "USA"
@@ -698,7 +698,7 @@ const sampleListings = [
   {
     "title": "Tidal House Escape",
     "description": "Modern home with tidal views, outdoor soaking tub, and calm interiors.",
-    "image": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=1200&q=80" },
     "price": 310,
     "location": "Martha's Vineyard",
     "country": "USA"
@@ -706,7 +706,7 @@ const sampleListings = [
   {
     "title": "Citrus Courtyard Villa",
     "description": "Sunny villa filled with citrus trees and shaded outdoor lounges.",
-    "image": "https://picsum.photos/seed/citruscourtyard/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/citruscourtyard/400/300" },
     "price": 235,
     "location": "Valencia",
     "country": "Spain"
@@ -714,7 +714,7 @@ const sampleListings = [
   {
     "title": "Maple Ridge Chalet",
     "description": "Cozy chalet framed by maple trees and crisp mountain air.",
-    "image": "https://picsum.photos/seed/mapleridge/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/mapleridge/400/300" },
     "price": 280,
     "location": "Whistler",
     "country": "Canada"
@@ -722,7 +722,7 @@ const sampleListings = [
   {
     "title": "Blue Door Apartment",
     "description": "Charming apartment with a blue front door and warm neighborhood charm.",
-    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80" },
     "price": 135,
     "location": "Porto",
     "country": "Portugal"
@@ -730,7 +730,7 @@ const sampleListings = [
   {
     "title": "Solstice Beach House",
     "description": "Open-plan beach house with sunrise decks and breezy interiors.",
-    "image": "https://picsum.photos/seed/solsticebeach/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/solsticebeach/400/300" },
     "price": 260,
     "location": "Cabo San Lucas",
     "country": "Mexico"
@@ -738,7 +738,7 @@ const sampleListings = [
   {
     "title": "North Shore Escape",
     "description": "Light-filled home near the coast with a wraparound deck.",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" },
     "price": 225,
     "location": "Maui",
     "country": "USA"
@@ -746,7 +746,7 @@ const sampleListings = [
   {
     "title": "Monsoon Grove House",
     "description": "Refreshing house with lush greenery and quiet spaces for rest.",
-    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80" },
     "price": 170,
     "location": "Kerala",
     "country": "India"
@@ -754,7 +754,7 @@ const sampleListings = [
   {
     "title": "Winter Lantern Chalet",
     "description": "Elegant chalet with warm interiors, snow views, and a private hot tub.",
-    "image": "https://picsum.photos/seed/winterlantern/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/winterlantern/400/300" },
     "price": 340,
     "location": "Zermatt",
     "country": "Switzerland"
@@ -762,7 +762,7 @@ const sampleListings = [
   {
     "title": "Harbor Light Residence",
     "description": "Modern residence with harbor lights, polished wood, and waterfront terraces.",
-    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+    "image": { filename: "listingimage", url: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80" },
     "price": 245,
     "location": "Oslo",
     "country": "Norway"
@@ -770,12 +770,11 @@ const sampleListings = [
   {
     "title": "Stone Market House",
     "description": "Historic retreat close to local markets and quiet courtyards.",
-    "image": "https://picsum.photos/seed/stonemarket/400/300",
+    "image": { filename: "listingimage", url: "https://picsum.photos/seed/stonemarket/400/300" },
     "price": 145,
     "location": "Santander",
-    "country": "Spain"
-  }
-
+    "country": "Spain",
+  },
 ];
 
 module.exports= { data: sampleListings };

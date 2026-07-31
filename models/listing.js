@@ -9,19 +9,38 @@ const listingSchema = new Schema({
     },
     description: String,
     image: {
-        type: String,
-        default : "https://images.pexels.com/photos/910012/pexels-photo-910012.jpeg",
-        set: (v) => v  === "" ?"https://images.pexels.com/photos/910012/pexels-photo-910012.jpeg" : v,      
+        url: String,
+        filename: String, 
     },
     price: Number,
     location: String,
     country: String,
+    // Store the geocoded map position so the show page can place a marker.
+    geometry: {
+        type: {
+            type: String,
+            enum: ["Point"],
+            required: true
+        },
+        coordinates: {
+            type: [Number],
+            required: true,
+        },
+    },
     reviews: [
         {
             type: Schema.Types.ObjectId,
             ref: "Review",
         },
     ],
+    owner: {
+        type: Schema.Types.ObjectId,
+        ref: "User",
+    },
+    // category: {
+    //     type: String,
+    //     enum: ["mountains", "arctic", "farms","beachs"]
+    // }
 });
 
 listingSchema.post("findOneAndDelete", async (listing) => {
