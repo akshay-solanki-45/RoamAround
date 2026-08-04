@@ -125,3 +125,207 @@ body {
      height: 300px;
      width: 100vh;
 }
+
+/* ===========================
+   FILTER SECTION
+=========================== */
+
+#filters {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 12px 8px;
+    scrollbar-width: none;
+    margin-bottom: 1rem;
+}
+
+#filters::-webkit-scrollbar {
+    display: none;
+}
+
+.filter {
+    flex: 0 0 auto;
+    width: 90px;
+    text-align: center;
+    opacity: 0.75;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter:hover {
+    opacity: 1;
+    transform: translateY(-5px);
+}
+
+.filter i {
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    font-size: 1.5rem;
+    border-radius: 50%;
+    background: #f8f9fa;
+    color: #555;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.filter:hover i {
+    background: #fe424d;
+    color: #fff;
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(254,66,77,0.35);
+}
+
+.filter p {
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* Active Filter */
+
+.filter.active i {
+    background: #fe424d;
+    color: white;
+}
+
+.filter.active p {
+    color: #fe424d;
+    font-weight: 600;
+}
+
+/* ===========================
+   TAX TOGGLE
+=========================== */
+
+.tax-info {
+    display: none;
+}
+
+.tax-toggle {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    padding: 10px 18px;
+    background: #fff;
+    margin-left: 15px;
+}
+
+/* ===========================
+   LISTING CARDS
+=========================== */
+
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.listing-card:hover {
+    transform: translateY(-6px);
+}
+
+.card-img-top {
+    height: 20rem;
+    object-fit: cover;
+    border-radius: 1rem !important;
+}
+
+.card-img-overlay {
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.card-img-overlay:hover {
+    opacity: 0.15;
+    background-color: white;
+}
+
+.listing-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 992px) {
+
+    #filters {
+        gap: 0.8rem;
+    }
+
+    .filter {
+        width: 80px;
+    }
+
+    .filter i {
+        width: 55px;
+        height: 55px;
+        line-height: 55px;
+        font-size: 1.3rem;
+    }
+
+    .card-img-top {
+        height: 18rem;
+    }
+}
+
+@media (max-width: 768px) {
+
+    #filters {
+        gap: 0.7rem;
+        padding: 10px;
+    }
+
+    .filter {
+        width: 70px;
+    }
+
+    .filter i {
+        width: 50px;
+        height: 50px;
+        line-height: 50px;
+        font-size: 1.2rem;
+    }
+
+    .filter p {
+        font-size: 0.72rem;
+    }
+
+    .tax-toggle {
+        display: none;
+    }
+
+    .card-img-top {
+        height: 15rem;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .filter {
+        width: 65px;
+    }
+
+    .filter i {
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+        font-size: 1rem;
+    }
+
+    .filter p {
+        font-size: 0.68rem;
+    }
+
+    .card-img-top {
+        height: 13rem;
+    }
+}
