@@ -1,6 +1,6 @@
-# 🏡 RoamAround
+# RoamAround
 
-RoamAround is a full-stack BnB (Bed & Breakfast) style booking platform where users can browse property listings, view details, and manage stays — built as a hands-on project to learn full-stack development from the ground up.
+RoamAround is a full-stack BnB-style listing platform. Users can browse listings, manage properties, write reviews, and sign in.
 
 ## 🚀 Features
 
@@ -8,58 +8,42 @@ RoamAround is a full-stack BnB (Bed & Breakfast) style booking platform where us
 - Create, read, update, and delete (CRUD) listings
 - Data persistence with MongoDB
 - Server-side routing and API handling with Express.js
-- Responsive front-end built with HTML & CSS
+- Responsive front end built with HTML, CSS, and EJS
+- User authentication and image uploads
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** HTML, CSS
-- **Backend:** Node.js, Express.js, Mongoose, EJS, schema design
+- **Frontend:** HTML, CSS, EJS
+- **Backend:** Node.js 24, Express 5, Mongoose
 - **Database:** MongoDB
-
-## 📚 What I Learned
-
-This project was built as a learning exercise, and helped me understand:
-
-- How CRUD operations work end-to-end in JavaScript
-- How MongoDB stores and structures data, and core MongoDB commands
-- How a full web project comes together — from backend routes to frontend rendering
-- How to structure and organize a real-world Node.js/Express project
 
 ## ⚙️ Getting Started
 
-### Prerequisites
-- Node.js installed
-- MongoDB installed locally or a MongoDB Atlas connection string
+### Requirements
 
-### Installation
+- Node.js 24.14.0 or newer in the Node 24 release line
+- A MongoDB connection string
+- Cloudinary credentials for listing image uploads
 
-```bash
-# Clone the repository
-git clone https://github.com/your-username/RoamAround.git
+### Setup
 
-# Navigate into the project folder
-cd RoamAround
-
-# Install dependencies
+```powershell
+git clone https://github.com/Arpit-Shakya1/RoamAround.git
+Set-Location RoamAround
 npm install
-
-# Start the server
-node app.js
+Copy-Item .env.example .env
 ```
 
-Then open `http://localhost:8080/listings` (or your configured port) in your browser.
+Edit `.env` with your MongoDB, session, and Cloudinary credentials. `GEOAPIFY_API_KEY` is optional; without it, listings are saved without geocoded map coordinates.
 
-## 📌 Future Improvements
+Start the app:
 
-- User authentication and login system
-- Booking/reservation functionality
-- Search and filter by location/price
+```powershell
+npm start
+```
 
-## 🙋‍♂️ Author
+For development with Node's file watcher, use `npm run dev`. The app listens on port `8080` by default; set `PORT` in `.env` to override it. Open `http://localhost:8080/listings`.
 
-**Akshay Pratap Singh**
-Built as part of my journey learning full-stack web development.
+## Environment variables
 
----
-
-⭐ If you found this project interesting, feel free to star the repo!
+See `.env.example` for the required variable names and local MongoDB example.
