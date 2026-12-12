@@ -1,18 +1,16 @@
-if (process.env.NODE_ENV != "production") {
+if (process.env.NODE_ENV !== "production") {
     require("dotenv").config();
 };
 
 const express = require("express");
 const app = express();
 const mongoose = require("mongoose");
-//const Listing = require("./models/listing.js");
 const path = require("path");
 const methodOverride = require("method-override");
 const ejsMate = require("ejs-mate");
-//const wrapAsync = require("./utils/wrapAsync.js");
 const ExpressError = require("./utils/ExpressError.js");
 const session = require("express-session");
-const {MongoStore} = require('connect-mongo');
+const { MongoStore } = require("connect-mongo");
 const flash = require("connect-flash");
 const passport = require("passport");
 const LocalStrategy = require("passport-local");
@@ -22,20 +20,20 @@ const listingRouter = require("./routes/listing.js");
 const reviewRouter = require("./routes/review.js");
 const userRouter = require("./routes/user.js");
  
-const dbUrl = process.env.MONGODB_URI;
-
-main()
- .then(() => {
-    console.log("connected to DB");
-})
- .catch((err) =>{
-    console.log(err);
-});
-
-
-async function main() {
-    await mongoose.connect(dbUrl);
+const requiredEnvVars = [
+    "MONGODB_URI",
+    "SECRET",
+    "CLOUD_NAME",
+    "CLOUD_API_KEY",
+    "CLOUD_API_SECRET",
+];
+const missingEnvVars = requiredEnvVars.filter((name) => !process.env[name]);
+if (missingEnvVars.length > 0) {
+    throw new Error(`Missing required environment variables: ${missingEnvVars.join(", ")}`);
 }
+
+const dbUrl = process.env.MONGODB_URI;
+const port = process.env.PORT || 8080;
 
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
@@ -53,8 +51,8 @@ const store = MongoStore.create({
     touchAfter: 24 * 3600,
 });
 
-store.on("error", () => {
-    console.log("ERROR in MONGO STORE");
+store.on("error", (error) => {
+    console.error("MongoDB session store error:", error);
 });
 
 const sessionOptions = {
@@ -100,6 +98,15 @@ app.use((err, req, res, next) => {
     //  res.status(statusCode).send(message);
 });
 
-app.listen(8080, () => {
-    console.log("server is listening to port: 8080");
+async function startServer() {
+    await mongoose.connect(dbUrl);
+    console.log("Connected to MongoDB");
+    app.listen(port, () => {
+        console.log(`Server is listening on port ${port}`);
+    });
+}
+
+startServer().catch((error) => {
+    console.error("Failed to start RoamAround:", error);
+    process.exitCode = 1;
 });
