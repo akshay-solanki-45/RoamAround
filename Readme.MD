@@ -28,7 +28,7 @@ RoamAround is a full-stack BnB-style listing platform. Users can browse listings
 ### Setup
 
 ```powershell
-git clone https://github.com/Arpit-Shakya1/RoamAround.git
+git clone https://github.com/"your-username"/RoamAround.git
 Set-Location RoamAround
 npm install
 Copy-Item .env.example .env
